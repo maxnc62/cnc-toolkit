@@ -1,9 +1,9 @@
 {
-  "version": "2026.11.25",
-  "date": "2026-11-25",
+  "version": "2026.12.01",
+  "date": "2026-12-01",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "e89ec2d4d482bbe1b92041e82a8a0d8ea64c0032e0abb7be194af150abbe0c41",
-  "taille": 1031055,
-  "notes_fr": "Nouveau : angle exterieur dans Traverse, decaisse conserve en haut des traverses de renfort, saisie clavier et parametres insensibles a la casse dans Traverse, apercus de Reseau debout sur chemin droit et arret de la face exterieure en bout de chemin, PDF du calpinage enrichi et choix des panneaux avant l'apercu.",
-  "notes_en": "New: outside corner in Brace, top recess kept on reinforcing braces, case-insensitive keyboard input and parameters in Brace, Pattern on Path previews upright on straight paths and outer face stopping at the path end, richer nesting PDF and panel choice before the preview."
+  "sha256": "30328cb74ecb889fb5c4ad4bc06af83ef08882ffb0674f7efc0a90e64b957690",
+  "taille": 1113349,
+  "notes_fr": "Nouveau : raccourcis Entrer dans le composant, Masquer les esquisses et Masquer le composant, detection automatique, pre-remplissage et symetrie des percages dans Nouvel objet de Reseau, corps avec angles depuis une face de reference, faces de reference laterales dans Traverse, montants de dossier inclines, export PDF du calpinage sans infos pieces, et correctifs de Reseau (recalcul, renommage, cote des montants, zone blanche).",
+  "notes_en": "New: shortcuts Enter component, Hide sketches and Hide component, automatic detection, pre-fill and mirrored drillings in Pattern on Path New object, body with angles from a reference face, side reference faces in Brace, inclined backrest uprights, nesting PDF export without part info, and Pattern on Path fixes (recompute, renaming, upright side, white area)."
 }
