@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.01",
-  "date": "2026-12-01",
+  "version": "2026.12.02",
+  "date": "2026-12-02",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "30328cb74ecb889fb5c4ad4bc06af83ef08882ffb0674f7efc0a90e64b957690",
-  "taille": 1113349,
-  "notes_fr": "Nouveau : raccourcis Entrer dans le composant, Masquer les esquisses et Masquer le composant, detection automatique, pre-remplissage et symetrie des percages dans Nouvel objet de Reseau, corps avec angles depuis une face de reference, faces de reference laterales dans Traverse, montants de dossier inclines, export PDF du calpinage sans infos pieces, et correctifs de Reseau (recalcul, renommage, cote des montants, zone blanche).",
-  "notes_en": "New: shortcuts Enter component, Hide sketches and Hide component, automatic detection, pre-fill and mirrored drillings in Pattern on Path New object, body with angles from a reference face, side reference faces in Brace, inclined backrest uprights, nesting PDF export without part info, and Pattern on Path fixes (recompute, renaming, upright side, white area)."
+  "sha256": "8f76706bbfab94c86575d1bef77930d0d51cc529fa1984f40e156d269425a6f2",
+  "taille": 1115055,
+  "notes_fr": "Nouveau : correctif Marge CNC sur les mortaises en bout, Modifier de Reseau qui reprend bien les percages, et PDF du calpinage plus lisible (profondeurs et diametres en 9 pt, percages entoures en bleu).",
+  "notes_en": "New: Margin fix on end mortises, Pattern on Path Edit now keeps drillings, and more readable nesting PDF (9 pt depths and diameters, drillings circled in blue)."
 }
