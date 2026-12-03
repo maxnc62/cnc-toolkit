@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.02",
-  "date": "2026-12-02",
+  "version": "2026.12.03",
+  "date": "2026-12-03",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "8f76706bbfab94c86575d1bef77930d0d51cc529fa1984f40e156d269425a6f2",
-  "taille": 1115055,
-  "notes_fr": "Nouveau : correctif Marge CNC sur les mortaises en bout, Modifier de Reseau qui reprend bien les percages, et PDF du calpinage plus lisible (profondeurs et diametres en 9 pt, percages entoures en bleu).",
-  "notes_en": "New: Margin fix on end mortises, Pattern on Path Edit now keeps drillings, and more readable nesting PDF (9 pt depths and diameters, drillings circled in blue)."
+  "sha256": "bde80d304f211b439a544a106e8ee95a64c2a505ae1f509b818e3352bb44b8b4",
+  "taille": 1126660,
+  "notes_fr": "Nouveau : Reseau (le 2e chemin reprend les reglages du 1er, traverses debout sur une arete, Modifier conserve le calpinage) et Calpinage (Copier ne deplace plus les corps, mode Organise pour l'export entreprise, PDF en couleur avec legende, bandeau matiere/epaisseur).",
+  "notes_en": "New: Pattern on Path (2nd path copies the 1st path's settings, rails standing on an edge, Edit keeps the nesting) and Nesting (Copy no longer moves bodies, Organized mode for shop export, color PDF with legend, material/thickness banner)."
 }
