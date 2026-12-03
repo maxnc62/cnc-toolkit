@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.03",
+  "version": "2026.12.03.2",
   "date": "2026-12-03",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "bde80d304f211b439a544a106e8ee95a64c2a505ae1f509b818e3352bb44b8b4",
-  "taille": 1126660,
-  "notes_fr": "Nouveau : Reseau (le 2e chemin reprend les reglages du 1er, traverses debout sur une arete, Modifier conserve le calpinage) et Calpinage (Copier ne deplace plus les corps, mode Organise pour l'export entreprise, PDF en couleur avec legende, bandeau matiere/epaisseur).",
-  "notes_en": "New: Pattern on Path (2nd path copies the 1st path's settings, rails standing on an edge, Edit keeps the nesting) and Nesting (Copy no longer moves bodies, Organized mode for shop export, color PDF with legend, material/thickness banner)."
+  "sha256": "4c1ae927db7f3cc58aa588b0f11b1a6d24e1445c6a2a74440edd7ec26ab89467",
+  "taille": 1184945,
+  "notes_fr": "Nouveau : Fiches pieces CNC (PDF des pieces avec vues), Version allegee CNC (copie du modele sans historique pour graver et calepiner plus vite), Calpinage (export DXF groupe ou separe, fonctionne sans historique), Gravure (nom du corps, centrage du texte, mode sans historique), Reseau (Deplacer et Tirer ne recalent plus les reseaux).",
+  "notes_en": "New: CNC Part Sheets (part PDF with views), CNC Lightweight Copy (history-free copy of the model for faster engraving and nesting), Nesting (grouped or separate DXF export, works without history), Engraving (body name, text centering, history-free mode), Pattern on Path (Move and Press Pull no longer recompute patterns)."
 }
