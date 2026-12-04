@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.04.3",
-  "date": "2026-12-04",
-  "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "e064da84cbf08d0c0154d8bf5b1abbfff0e30f916f3ec1bba5fc6c53c700b407",
-  "taille": 1203978,
-  "notes_fr": "Fiches pieces CNC : surlignage de la piece, pieces identiques regroupees, fleches mieux reparties, nouveau design du PDF, matieres et densites, vues sur fond blanc. Pages de montage (vues de face, etapes de bas en haut, montage manuel). Carte Version allegee dans la fenetre CNC Toolkit. Montage : vue isometrique de face propre a chaque module (cote ouvert, vers le dos), choix Face ou Isometrique globale. Gravure CNC : conditions de nom (Commence par T2 : T2 (1), T2-2... sont graves T2).",
-  "notes_en": "CNC Part Sheets: part highlighting, identical parts grouped, better arrow placement, new PDF design, materials and densities, white-background views. Assembly pages (front views, bottom-to-top steps, manual assembly). Lightweight Copy card in the CNC Toolkit window. Assembly: isometric front view specific to each module (open side, facing its back panel), choice of Front or global Isometric. Engraving CNC: name conditions (Starts with T2: T2 (1), T2-2... are engraved T2)."
+    "version":  "2026.12.04.4",
+    "date":  "2026-12-04",
+    "zip":  "telecharger/CNC_Toolkit_Installation.zip",
+    "sha256":  "80c5b9ab30085958f87b39e7b88885510fac31813265c6f2940cd9b099450141",
+    "taille":  1221155,
+    "notes_fr":  "Fiches pieces CNC : surlignage de la piece, pieces identiques regroupees, fleches mieux reparties, nouveau design du PDF, matieres et densites, vues sur fond blanc. Pages de montage (vues de face, etapes de bas en haut, montage manuel). Carte Version allegee dans la fenetre CNC Toolkit. Montage : vue isometrique de face propre a chaque module (cote ouvert, vers le dos), choix Face ou Isometrique globale. Gravure CNC : conditions de nom (Commence par T2 : T2 (1), T2-2... sont graves T2). Gravure CNC : case Masquer les pieces deja gravees, affichage du nom du corps/composant clique. Nouvel outil Copies de corps CNC (avec historique et modification).",
+    "notes_en":  "CNC Part Sheets: part highlighting, identical parts grouped, better arrow placement, new PDF design, materials and densities, white-background views. Assembly pages (front views, bottom-to-top steps, manual assembly). Lightweight Copy card in the CNC Toolkit window. Assembly: isometric front view specific to each module (open side, facing its back panel), choice of Front or global Isometric. Engraving CNC: name conditions (Starts with T2: T2 (1), T2-2... are engraved T2). Engraving CNC: Hide already engraved parts checkbox, name of the clicked body/component shown. New Body Copies CNC tool (with history and edit)."
 }
