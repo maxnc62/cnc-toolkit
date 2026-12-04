@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.04",
+  "version": "2026.12.04.2",
   "date": "2026-12-04",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "5cbb9effc9520a1fce69864b41a21ecfdc516cd08d894ae7ff340e350884ef51",
-  "taille": 1212473,
-  "notes_fr": "Fiches pieces CNC : surlignage de la piece, pieces identiques regroupees, fleches mieux reparties, nouveau design du PDF, matieres et densites, vues sur fond blanc. Pages de montage (vues de face, etapes de bas en haut, montage manuel). Carte Version allegee dans la fenetre CNC Toolkit.",
-  "notes_en": "CNC Part Sheets: part highlighting, identical parts grouped, better arrow placement, new PDF design, materials and densities, white-background views. Assembly pages (front views, bottom-to-top steps, manual assembly). Lightweight Copy card in the CNC Toolkit window."
+  "sha256": "5a443452f1bd31a3e0f58d6008e04d71f44c526e12c6ea5b5e71764d9739c338",
+  "taille": 1211026,
+  "notes_fr": "Fiches pieces CNC : surlignage de la piece, pieces identiques regroupees, fleches mieux reparties, nouveau design du PDF, matieres et densites, vues sur fond blanc. Pages de montage (vues de face, etapes de bas en haut, montage manuel). Carte Version allegee dans la fenetre CNC Toolkit. Montage : vue isometrique de face propre a chaque module (cote ouvert, vers le dos), choix Face ou Isometrique globale.",
+  "notes_en": "CNC Part Sheets: part highlighting, identical parts grouped, better arrow placement, new PDF design, materials and densities, white-background views. Assembly pages (front views, bottom-to-top steps, manual assembly). Lightweight Copy card in the CNC Toolkit window. Assembly: isometric front view specific to each module (open side, facing its back panel), choice of Front or global Isometric."
 }
