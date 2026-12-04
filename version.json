@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.03.2",
-  "date": "2026-12-03",
+  "version": "2026.12.04",
+  "date": "2026-12-04",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "4c1ae927db7f3cc58aa588b0f11b1a6d24e1445c6a2a74440edd7ec26ab89467",
-  "taille": 1184945,
-  "notes_fr": "Nouveau : Fiches pieces CNC (PDF des pieces avec vues), Version allegee CNC (copie du modele sans historique pour graver et calepiner plus vite), Calpinage (export DXF groupe ou separe, fonctionne sans historique), Gravure (nom du corps, centrage du texte, mode sans historique), Reseau (Deplacer et Tirer ne recalent plus les reseaux).",
-  "notes_en": "New: CNC Part Sheets (part PDF with views), CNC Lightweight Copy (history-free copy of the model for faster engraving and nesting), Nesting (grouped or separate DXF export, works without history), Engraving (body name, text centering, history-free mode), Pattern on Path (Move and Press Pull no longer recompute patterns)."
+  "sha256": "5cbb9effc9520a1fce69864b41a21ecfdc516cd08d894ae7ff340e350884ef51",
+  "taille": 1212473,
+  "notes_fr": "Fiches pieces CNC : surlignage de la piece, pieces identiques regroupees, fleches mieux reparties, nouveau design du PDF, matieres et densites, vues sur fond blanc. Pages de montage (vues de face, etapes de bas en haut, montage manuel). Carte Version allegee dans la fenetre CNC Toolkit.",
+  "notes_en": "CNC Part Sheets: part highlighting, identical parts grouped, better arrow placement, new PDF design, materials and densities, white-background views. Assembly pages (front views, bottom-to-top steps, manual assembly). Lightweight Copy card in the CNC Toolkit window."
 }
