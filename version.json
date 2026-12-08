@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.08.1",
+  "version": "2026.12.08.2",
   "date": "2026-12-08",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "20a109e64e7e2f442eb09d7e04a24f9cbf1b4d598d9fc7c87492899f712f0d1f",
-  "taille": 1490059,
-  "notes_fr": "Dernieres modifications Fiches pieces CNC et Organiser le plan (FichesPiecesCNC, fiches_pdf, montage_cnc, organiser_plan).",
-  "notes_en": "Latest CNC Part Sheets and Organise Plan changes."
+  "sha256": "31c776675a45895f4603a078bc2c2b63d496a74b09a7397a2f0a90e12188242f",
+  "taille": 1493468,
+  "notes_fr": "Menu Versions du plan de montage (Organiser le plan, FichesPiecesCNC).",
+  "notes_en": "Versions menu for the assembly plan (Organise Plan, FichesPiecesCNC)."
 }
