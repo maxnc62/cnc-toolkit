@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.06.2",
-  "date": "2026-12-06",
+  "version": "2026.12.08.1",
+  "date": "2026-12-08",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "44b6264f530a2479730f9eac820d16ecaf40dc4ba769202a2c818ba2dec988d0",
-  "taille": 1448101,
-  "notes_fr": "Fiches pieces CNC et Organiser le plan (nouvelle fenetre, plans de montage plus rapides), nouveaux outils Renommer pieces CNC et Cotes proches CNC, barre de finition, ajustements Calepinage, Gravure, Copies de corps et Version allegee. Dernieres modifications Fiches pieces / Organiser le plan.",
-  "notes_en": "CNC Part Sheets and Organise Plan (new window, faster assembly plans), new tools Rename Parts CNC and Nearby Dimensions CNC, finishing bar, tweaks to Calpinage, Engraving, Body Copies and Lightweight version. Latest Part Sheets / Organise Plan changes."
+  "sha256": "20a109e64e7e2f442eb09d7e04a24f9cbf1b4d598d9fc7c87492899f712f0d1f",
+  "taille": 1490059,
+  "notes_fr": "Dernieres modifications Fiches pieces CNC et Organiser le plan (FichesPiecesCNC, fiches_pdf, montage_cnc, organiser_plan).",
+  "notes_en": "Latest CNC Part Sheets and Organise Plan changes."
 }
