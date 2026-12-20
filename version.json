@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.20.1",
+  "version": "2026.12.20.2",
   "date": "2026-12-20",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "1c8063032055ce82c75cc3f9143587a3dddc544c0cacfe50ce4f124c2102fee1",
-  "taille": 1665919,
-  "notes_fr": "Ordre de montage, arbre complet, calepinage rapide, matière CP peuplier, renommage des pièces identiques et autres améliorations de Fiches pièces / Organiser le plan.",
-  "notes_en": "Assembly order editor, full tree, quick nesting, poplar plywood material, identical-part renaming and other Fiches pièces / Organise Plan improvements."
+  "sha256": "e14fac91afa9dcc4163555a15263274d103234aec7a82bf9e6a937d454257f72",
+  "taille": 1667583,
+  "notes_fr": "Organiser le plan : les préférences (format, projet, auteur, vues) sont maintenant synchronisées entre PC via le dossier partagé (OneDrive / TimeTracker), le plus récent gagne.",
+  "notes_en": "Organise Plan: preferences (format, project, author, views) are now synced between PCs through the shared folder (OneDrive / TimeTracker), most recent wins."
 }
