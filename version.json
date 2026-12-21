@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.21.1",
+  "version": "2026.12.21.2",
   "date": "2026-12-21",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "b7dee8e9fbf968e29390ed0395a41449a6d16c748f30a5518a5138dd5cc94e4f",
-  "taille": 1650387,
-  "notes_fr": "Gravure, export calepinage (feuillures), éclaté FD2, détection des pièces à visser, règle de vissage du plan de montage et rendu PDF améliorés.",
-  "notes_en": "Engraving, nesting export (rabbets), FD2 exploded view, screw-part detection, assembly screwing rule and PDF rendering improved."
+  "sha256": "2031106c57f095c4a0045f62697a874c266e8a2666d7f5fb9bf38e22029711d4",
+  "taille": 1675999,
+  "notes_fr": "Fiches pièces : code découpé en modules, page « Tri » des pièces, plan de montage et PDF améliorés.",
+  "notes_en": "Part sheets: code split into modules, new parts « Sort » page, assembly plan and PDF improved."
 }
