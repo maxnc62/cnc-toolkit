@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.20.2",
-  "date": "2026-12-20",
+  "version": "2026.12.21.1",
+  "date": "2026-12-21",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "e14fac91afa9dcc4163555a15263274d103234aec7a82bf9e6a937d454257f72",
-  "taille": 1667583,
-  "notes_fr": "Organiser le plan : les préférences (format, projet, auteur, vues) sont maintenant synchronisées entre PC via le dossier partagé (OneDrive / TimeTracker), le plus récent gagne.",
-  "notes_en": "Organise Plan: preferences (format, project, author, views) are now synced between PCs through the shared folder (OneDrive / TimeTracker), most recent wins."
+  "sha256": "b7dee8e9fbf968e29390ed0395a41449a6d16c748f30a5518a5138dd5cc94e4f",
+  "taille": 1650387,
+  "notes_fr": "Gravure, export calepinage (feuillures), éclaté FD2, détection des pièces à visser, règle de vissage du plan de montage et rendu PDF améliorés.",
+  "notes_en": "Engraving, nesting export (rabbets), FD2 exploded view, screw-part detection, assembly screwing rule and PDF rendering improved."
 }
