@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.21.2",
-  "date": "2026-12-21",
+  "version": "2026.12.22.1",
+  "date": "2026-12-22",
   "zip": "telecharger/CNC_Toolkit_Installation.zip",
-  "sha256": "2031106c57f095c4a0045f62697a874c266e8a2666d7f5fb9bf38e22029711d4",
-  "taille": 1675999,
-  "notes_fr": "Fiches pièces : code découpé en modules, page « Tri » des pièces, plan de montage et PDF améliorés.",
-  "notes_en": "Part sheets: code split into modules, new parts « Sort » page, assembly plan and PDF improved."
+  "sha256": "05344a697b9a20b9a81bfb7ad353e5d5ab2e4159513c94471029856a2de118f8",
+  "taille": 1819783,
+  "notes_fr": "Nouvel outil Coques CNC : colonne d'outils de coques (développé à plat, créer une coque, surcoque, retraits, assemblage et perçage des assemblages, gabarit de coque, impression du gabarit), pris en compte dans l'historique.",
+  "notes_en": "New Shells CNC tool: shell tools column (flat pattern, create a shell, over-shell, setbacks, joints and joint drilling, shell template, template printing), supported in the history."
 }
